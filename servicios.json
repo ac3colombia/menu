@@ -1,0 +1,25 @@
+{
+  "version": "2026-12-27",
+  "grupos": [
+    {"titulo": "Servicios de AC3", "items": [
+      {"nombre": "Ortofotos de Bogotá", "url": "https://ortofotos.ac3.org.co/", "desc": "Fotos aéreas de IDECA para mapear en iD y JOSM"},
+      {"nombre": "Osmose Colombia", "url": "https://osmose.ac3.org.co/es/map/", "desc": "Errores del mapa de Colombia para corregir"},
+      {"nombre": "Overpass Colombia", "url": "https://overpass.ac3.org.co/", "desc": "Consultas a los datos de OSM de Colombia, con historia"},
+      {"nombre": "Teselas de Colombia", "url": "https://teselas.ac3.org.co/colombia", "desc": "Mapa base vectorial para tus visores"},
+      {"nombre": "Calle Completa", "url": "https://callecompleta.ac3.org.co/", "desc": "App para mapear aceras, cruces y bordillos"},
+      {"nombre": "Reporta daños", "url": "https://reporta.ac3.org.co/", "desc": "Reportes de daños en construcciones"},
+      {"nombre": "Mi negocio en el mapa", "url": "https://minegocioenelmapa.com/", "desc": "Pon tu negocio en los mapas"},
+      {"nombre": "Certificados AC3", "url": "https://certificados.ac3.org.co/", "desc": "Certificados de mapatones y talleres"},
+      {"nombre": "Bot de alertas en Telegram", "url": "https://t.me/ac3colombia_bot", "desc": "Avisos de cambios en el mapa de tu zona"}
+    ]},
+    {"titulo": "De la comunidad OSM Latam", "items": [
+      {"nombre": "GeoServer", "url": "https://geoserver.osm.lat/geoserver/index.html", "desc": "Capas de referencia para mapear"},
+      {"nombre": "OpenDroneMap", "url": "https://opendrone.osm.lat/login/", "desc": "Procesamiento de fotos de dron"},
+      {"nombre": "Notas de OSM", "url": "https://notes.osm.lat/", "desc": "Visor de notas de OpenStreetMap"},
+      {"nombre": "Detalle de mapeo", "url": "https://detalle.osm.lat/", "desc": "Mapa de hexágonos con el detalle del mapeo"},
+      {"nombre": "Certificados OSM Latam", "url": "https://certificados.osm.lat/", "desc": "Certificados de eventos de la comunidad"},
+      {"nombre": "Estado de los servicios", "url": "https://status.osm.lat/", "desc": "Qué está funcionando ahora"}
+    ]}
+  ],
+  "anuncios": []
+}

@@ -1,6 +1,6 @@
 # Menú común de AC3
 
-Botón flotante con el símbolo de AC3 que abre la lista de servicios de AC3 (capítulo de OpenStreetMap en Colombia) y de la comunidad OSM Latam, más los anuncios vigentes (mapatones, State of the Map, convocatorias).
+Botón flotante con el símbolo de AC3 que abre la lista de servicios de AC3 (capítulo de OpenStreetMap en Colombia), más los anuncios vigentes (mapatones, State of the Map, convocatorias).
 
 ## Ponerlo en una página
 

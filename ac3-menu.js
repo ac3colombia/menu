@@ -9,7 +9,7 @@
   var pos = (yo && yo.getAttribute('data-posicion')) || 'abajo-izquierda';
   var LOGO = base + 'ac3.png';
   var POL = 'https://www.ac3.org.co/quienes-somos/tratamiento-de-datos-personales/';
-  var USO = 'https://www.ac3.org.co/politica-de-uso/';
+  var USO = 'https://www.ac3.org.co/servicios/politica-de-uso/';
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function vigentes(a) {
     var hoy = new Date().toISOString().slice(0, 10);

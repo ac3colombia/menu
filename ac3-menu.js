@@ -9,6 +9,7 @@
   var pos = (yo && yo.getAttribute('data-posicion')) || 'abajo-izquierda';
   var LOGO = base + 'ac3.png';
   var POL = 'https://www.ac3.org.co/quienes-somos/tratamiento-de-datos-personales/';
+  var USO = 'https://www.ac3.org.co/politica-de-uso/';
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function vigentes(a) {
     var hoy = new Date().toISOString().slice(0, 10);
@@ -47,7 +48,7 @@
         html += '<a class="i' + (es ? ' aqui' : '') + '" href="' + esc(it.url) + '"' + (es ? '' : ' target="_blank" rel="noopener"') + '><b>' + esc(it.nombre) + (es ? ' (estás aquí)' : '') + '</b><span>' + esc(it.desc) + '</span></a>';
       });
     });
-    html += '<div class="pie"><a href="https://www.ac3.org.co/" target="_blank" rel="noopener">ac3.org.co</a> · <a href="' + POL + '" target="_blank" rel="noopener">Tratamiento de datos (Ley 1581)</a></div></div>';
+    html += '<div class="pie"><a href="https://www.ac3.org.co/" target="_blank" rel="noopener">ac3.org.co</a> · <a href="' + POL + '" target="_blank" rel="noopener">Tratamiento de datos (Ley 1581)</a> · <a href="' + USO + '" target="_blank" rel="noopener">Política de uso</a></div></div>';
     r.innerHTML = html;
     var b = r.querySelector('button.b'), p = r.querySelector('.p');
     function poner(on) { p.classList.toggle('on', on); b.setAttribute('aria-expanded', on ? 'true' : 'false'); }

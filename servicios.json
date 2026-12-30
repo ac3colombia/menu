@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29",
+ "version": "2026-12-29b",
  "grupos": [
   {
    "titulo": "Servicios de AC3",
@@ -15,6 +15,21 @@
      "desc": "Pisos y salones por dentro de los edificios"
     },
     {
+     "nombre": "Buscador de lugares",
+     "url": "https://buscar.ac3.org.co/",
+     "desc": "Direcciones y lugares de Colombia, con mapa"
+    },
+    {
+     "nombre": "Rutas",
+     "url": "https://ruteo.ac3.org.co/",
+     "desc": "Rutas por Colombia, también en silla de ruedas"
+    },
+    {
+     "nombre": "Mapa 3D",
+     "url": "https://3d.ac3.org.co/",
+     "desc": "Colombia en tres dimensiones, con edificios"
+    },
+    {
      "nombre": "Ortofotos de Bogotá",
      "url": "https://ortofotos.ac3.org.co/",
      "desc": "Fotos aéreas de IDECA para mapear en iD y JOSM"
@@ -27,16 +42,11 @@
     {
      "nombre": "Overpass Colombia",
      "url": "https://overpass.ac3.org.co/",
-     "desc": "Consultas a los datos de OSM de Colombia, con historia"
-    },
-    {
-     "nombre": "Overpass turbo",
-     "url": "https://overpass.ac3.org.co/turbo/",
-     "desc": "Editor web de consultas a Overpass Colombia"
+     "desc": "Consultas a los datos de OSM de Colombia, con historia y Overpass turbo"
     },
     {
      "nombre": "Teselas de Colombia",
-     "url": "https://teselas.ac3.org.co/colombia",
+     "url": "https://teselas.ac3.org.co/",
      "desc": "Mapa base vectorial para tus visores"
     },
     {

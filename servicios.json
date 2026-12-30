@@ -30,7 +30,7 @@
      "desc": "Consultas a los datos de OSM de Colombia, con historia"
     },
     {
-     "nombre": "overpass turbo",
+     "nombre": "Overpass turbo",
      "url": "https://overpass.ac3.org.co/turbo/",
      "desc": "Editor web de consultas a Overpass Colombia"
     },

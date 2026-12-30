@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29b",
+ "version": "2026-12-29c",
  "grupos": [
   {
    "titulo": "Servicios de AC3",
@@ -10,9 +10,9 @@
      "desc": "Mapa de Colombia con buscador y rutas, también en silla de ruedas"
     },
     {
-     "nombre": "Visor indoor UNAL",
+     "nombre": "Mapas de interiores",
      "url": "https://mapa.ac3.org.co/indoor/",
-     "desc": "Pisos y salones por dentro de los edificios"
+     "desc": "Pisos y salones por dentro: UNAL, CC Plaza Norte y Catedral Primada"
     },
     {
      "nombre": "Buscador de lugares",

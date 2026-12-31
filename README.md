@@ -28,3 +28,7 @@ Ejemplo de anuncio:
 ## Privacidad
 
 No usa cookies ni rastrea a nadie: solo descarga `servicios.json` y el logo desde este sitio. Al pie enlaza la [política de tratamiento de datos de AC3](https://www.ac3.org.co/quienes-somos/tratamiento-de-datos-personales/) (Ley 1581 de 2012).
+
+## Íconos
+
+Cada servicio de `servicios.json` puede llevar `"icono": "iconos/<nombre>.png"` (64×64). El menú lo muestra a la izquierda del nombre. Los íconos propios de AC3 son de la familia v2 (fondo azul, dibujo blanco y punto coral); los SVG de origen están en Dropbox, en 44-infraestructura-ti/favicons/v2.

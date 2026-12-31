@@ -31,6 +31,7 @@
       'h3{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#001487;margin:12px 0 4px}' +
       'a.i{display:block;text-decoration:none;color:#1d2433;padding:6px 8px;border-radius:6px}a.i:hover,a.i:focus{background:#eef1f8;outline:none}' +
       'a.i b{display:block;font-size:14px}a.i span{display:block;font-size:12px;color:#556070}a.i.aqui{background:#f3f5fa}' +
+      'a.i.c{display:flex;gap:10px;align-items:center}a.i.c img{width:28px;height:28px;flex:none;border-radius:6px}a.i.c div{min-width:0}' +
       '.an{display:block;background:#fff6dd;border:1px solid #f0d58a;border-radius:8px;padding:8px;margin:0 0 8px;text-decoration:none;color:#3b2f00;font-size:13px}' +
       '.an b{display:block;font-size:14px}.pie{font-size:11px;color:#556070;margin-top:10px;border-top:1px solid #e6e9f0;padding-top:6px}.pie a{color:#556070}' +
       '@media (prefers-color-scheme:dark){.p{background:#1b2030;color:#e8ebf2;border-color:#2c3346}a.i{color:#e8ebf2}a.i:hover,a.i:focus,a.i.aqui{background:#262d42}a.i span,.s,.pie,.pie a{color:#a9b2c3}h3{color:#8fa2ff}}' +
@@ -45,7 +46,8 @@
       html += '<h3>' + esc(g.titulo) + '</h3>';
       g.items.forEach(function (it) {
         var es = false; try { es = new URL(it.url).hostname === aqui; } catch (e) {}
-        html += '<a class="i' + (es ? ' aqui' : '') + '" href="' + esc(it.url) + '"' + (es ? '' : ' target="_blank" rel="noopener"') + '><b>' + esc(it.nombre) + (es ? ' (estás aquí)' : '') + '</b><span>' + esc(it.desc) + '</span></a>';
+        var ico = it.icono ? '<img alt="" loading="lazy" src="' + esc(base + it.icono) + '">' : '';
+        html += '<a class="i' + (ico ? ' c' : '') + (es ? ' aqui' : '') + '" href="' + esc(it.url) + '"' + (es ? '' : ' target="_blank" rel="noopener"') + '>' + ico + '<div><b>' + esc(it.nombre) + (es ? ' (estás aquí)' : '') + '</b><span>' + esc(it.desc) + '</span></div></a>';
       });
     });
     html += '<div class="pie"><a href="https://www.ac3.org.co/" target="_blank" rel="noopener">ac3.org.co</a> · <a href="' + POL + '" target="_blank" rel="noopener">Tratamiento de datos (Ley 1581)</a> · <a href="' + USO + '" target="_blank" rel="noopener">Política de uso</a></div></div>';

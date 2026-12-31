@@ -1,96 +1,113 @@
 {
- "version": "2026-12-29c",
- "grupos": [
-  {
-   "titulo": "Servicios de AC3",
-   "items": [
+  "version": "2026-12-29c",
+  "grupos": [
     {
-     "nombre": "Mapa de AC3",
-     "url": "https://mapa.ac3.org.co/",
-     "desc": "Mapa de Colombia con buscador y rutas, también en silla de ruedas"
-    },
-    {
-     "nombre": "Mapas de interiores",
-     "url": "https://mapa.ac3.org.co/indoor/",
-     "desc": "Pisos y salones por dentro: UNAL, CC Plaza Norte y Catedral Primada"
-    },
-    {
-     "nombre": "Buscador de lugares",
-     "url": "https://buscar.ac3.org.co/",
-     "desc": "Direcciones y lugares de Colombia, con mapa"
-    },
-    {
-     "nombre": "Rutas",
-     "url": "https://ruteo.ac3.org.co/",
-     "desc": "Rutas por Colombia, también en silla de ruedas"
-    },
-    {
-     "nombre": "Mapa 3D",
-     "url": "https://3d.ac3.org.co/",
-     "desc": "Colombia en tres dimensiones, con edificios"
-    },
-    {
-     "nombre": "Ortofotos de Bogotá",
-     "url": "https://ortofotos.ac3.org.co/",
-     "desc": "Fotos aéreas de IDECA para mapear en iD y JOSM"
-    },
-    {
-     "nombre": "Osmose Colombia",
-     "url": "https://osmose.ac3.org.co/es/map/",
-     "desc": "Errores del mapa de Colombia para corregir"
-    },
-    {
-     "nombre": "Overpass Colombia",
-     "url": "https://overpass.ac3.org.co/",
-     "desc": "Consultas a los datos de OSM de Colombia, con historia y Overpass turbo"
-    },
-    {
-     "nombre": "Teselas de Colombia",
-     "url": "https://teselas.ac3.org.co/",
-     "desc": "Mapa base vectorial para tus visores"
-    },
-    {
-     "nombre": "Calle Completa",
-     "url": "https://callecompleta.ac3.org.co/",
-     "desc": "App para mapear aceras, cruces y bordillos"
-    },
-    {
-     "nombre": "Reporta daños",
-     "url": "https://reporta.ac3.org.co/",
-     "desc": "Reportes de daños en construcciones"
-    },
-    {
-     "nombre": "Mi negocio en el mapa",
-     "url": "https://minegocioenelmapa.com/",
-     "desc": "Pon tu negocio en los mapas"
-    },
-    {
-     "nombre": "Certificados AC3",
-     "url": "https://certificados.ac3.org.co/",
-     "desc": "Certificados de mapatones y talleres"
-    },
-    {
-     "nombre": "Bot de alertas en Telegram",
-     "url": "https://t.me/ac3colombia_bot",
-     "desc": "Avisos de cambios en el mapa de tu zona"
-    },
-    {
-     "nombre": "Aula AC3",
-     "url": "https://aula.ac3.org.co/",
-     "desc": "Cursos de Pluvia y de la brigada de pilotos de drones"
-    },
-    {
-     "nombre": "Pluvia",
-     "url": "https://pluvia.ac3.org.co/",
-     "desc": "Medir la lluvia entre todos"
-    },
-    {
-     "nombre": "Estado de los servicios",
-     "url": "https://status.ac3.org.co/",
-     "desc": "Qué está funcionando ahora"
+      "titulo": "Servicios de AC3",
+      "items": [
+        {
+          "nombre": "Mapa de AC3",
+          "url": "https://mapa.ac3.org.co/",
+          "desc": "Mapa de Colombia con buscador y rutas, también en silla de ruedas",
+          "icono": "iconos/mapa.png"
+        },
+        {
+          "nombre": "Mapas de interiores",
+          "url": "https://mapa.ac3.org.co/indoor/",
+          "desc": "Pisos y salones por dentro: UNAL, CC Plaza Norte y Catedral Primada",
+          "icono": "iconos/indoor.png"
+        },
+        {
+          "nombre": "Buscador de lugares",
+          "url": "https://buscar.ac3.org.co/",
+          "desc": "Direcciones y lugares de Colombia, con mapa",
+          "icono": "iconos/buscar.png"
+        },
+        {
+          "nombre": "Rutas",
+          "url": "https://ruteo.ac3.org.co/",
+          "desc": "Rutas por Colombia, también en silla de ruedas",
+          "icono": "iconos/ruteo.png"
+        },
+        {
+          "nombre": "Mapa 3D",
+          "url": "https://3d.ac3.org.co/",
+          "desc": "Colombia en tres dimensiones, con edificios",
+          "icono": "iconos/3d.png"
+        },
+        {
+          "nombre": "Ortofotos de Bogotá",
+          "url": "https://ortofotos.ac3.org.co/",
+          "desc": "Fotos aéreas de IDECA para mapear en iD y JOSM",
+          "icono": "iconos/ortofotos.png"
+        },
+        {
+          "nombre": "Osmose Colombia",
+          "url": "https://osmose.ac3.org.co/es/map/",
+          "desc": "Errores del mapa de Colombia para corregir",
+          "icono": "iconos/osmose.png"
+        },
+        {
+          "nombre": "Overpass Colombia",
+          "url": "https://overpass.ac3.org.co/",
+          "desc": "Consultas a los datos de OSM de Colombia, con historia y Overpass turbo",
+          "icono": "iconos/overpass.png"
+        },
+        {
+          "nombre": "Teselas de Colombia",
+          "url": "https://teselas.ac3.org.co/",
+          "desc": "Mapa base vectorial para tus visores",
+          "icono": "iconos/teselas.png"
+        },
+        {
+          "nombre": "Calle Completa",
+          "url": "https://callecompleta.ac3.org.co/",
+          "desc": "App para mapear aceras, cruces y bordillos",
+          "icono": "iconos/callecompleta.png"
+        },
+        {
+          "nombre": "Reporta daños",
+          "url": "https://reporta.ac3.org.co/",
+          "desc": "Reportes de daños en construcciones",
+          "icono": "iconos/reporta.png"
+        },
+        {
+          "nombre": "Mi negocio en el mapa",
+          "url": "https://minegocioenelmapa.com/",
+          "desc": "Pon tu negocio en los mapas",
+          "icono": "iconos/minegocio.png"
+        },
+        {
+          "nombre": "Certificados AC3",
+          "url": "https://certificados.ac3.org.co/",
+          "desc": "Certificados de mapatones y talleres",
+          "icono": "iconos/certificados.png"
+        },
+        {
+          "nombre": "Bot de alertas en Telegram",
+          "url": "https://t.me/ac3colombia_bot",
+          "desc": "Avisos de cambios en el mapa de tu zona",
+          "icono": "iconos/bot.png"
+        },
+        {
+          "nombre": "Aula AC3",
+          "url": "https://aula.ac3.org.co/",
+          "desc": "Cursos de Pluvia y de la brigada de pilotos de drones",
+          "icono": "iconos/aula.png"
+        },
+        {
+          "nombre": "Pluvia",
+          "url": "https://pluvia.ac3.org.co/",
+          "desc": "Medir la lluvia entre todos",
+          "icono": "iconos/pluvia.png"
+        },
+        {
+          "nombre": "Estado de los servicios",
+          "url": "https://status.ac3.org.co/",
+          "desc": "Qué está funcionando ahora",
+          "icono": "iconos/status.png"
+        }
+      ]
     }
-   ]
-  }
- ],
- "anuncios": []
+  ],
+  "anuncios": []
 }

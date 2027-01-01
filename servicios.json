@@ -17,6 +17,18 @@
           "icono": "iconos/indoor.png"
         },
         {
+          "nombre": "Visor de evacuación",
+          "url": "https://evacuacion.ac3.org.co/",
+          "desc": "Rutas de evacuación, salidas y puntos de encuentro por piso (FCE UNAL, prueba)",
+          "icono": "iconos/evacuacion.png"
+        },
+        {
+          "nombre": "Lugares en voz",
+          "url": "https://voz.ac3.org.co/",
+          "desc": "Indicaciones en texto y voz para personas ciegas, por piso (FCE UNAL, prueba)",
+          "icono": "iconos/voz.png"
+        },
+        {
           "nombre": "Buscador de lugares",
           "url": "https://buscar.ac3.org.co/",
           "desc": "Direcciones y lugares de Colombia, con mapa",
